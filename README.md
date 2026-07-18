@@ -26,7 +26,8 @@ $env:PYTHONPATH = "src"
 python -m crowdwisdom_quant.cli init-db
 python -m crowdwisdom_quant.cli ingest-events --days 180
 python -m crowdwisdom_quant.cli ingest-trades data/raw/trades.csv
-python -m crowdwisdom_quant.cli train --accounts account_a account_b
+python -m crowdwisdom_quant.cli train --accounts account_a account_b #account_a and account_b are placeholders here
+python -m crowdwisdom_quant.cli train #use this only to train on all accounts
 ```
 
 Outputs appear in `artifacts/`:
